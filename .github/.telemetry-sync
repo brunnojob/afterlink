@@ -1,4 +1,4 @@
 date=2026-12-01
-seq=1985
-ts=1796135775
-scope=analytics
+seq=1986
+ts=1796135781
+scope=edge-cache
