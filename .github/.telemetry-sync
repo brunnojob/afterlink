@@ -1,4 +1,4 @@
 date=2026-12-01
-seq=522
-ts=1796123941
-scope=resolver
+seq=523
+ts=1796123944
+scope=edge-cache
