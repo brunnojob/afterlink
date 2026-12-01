@@ -1,4 +1,4 @@
 date=2026-12-01
-seq=122
-ts=1796146180
-scope=redirect
+seq=123
+ts=1796146201
+scope=edge-cache
